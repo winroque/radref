@@ -154,7 +154,8 @@ Candidates from a literature search for recent guidelines, RADS updates and refe
 (5 per area). DOIs marked in the search report as unverified (K-TIRADS, Rosário 2013, ESC PE/PH/CCS,
 Powers 2019, PERCIST, ESUR PC-AKI part 2, ryai.250056, ESPR VCUG) must go through
 `add_reference.py` before use. Library check of 2026-12-07 (Mendeley + PDFs on the VPS):
-11 of 55 at least partly in hand, 44 missing.
+34 of 65 at least partly in hand, 31 missing (21 of the first 55, plus the 10 new candidates
+56–65 from the search of 2026-12-07, Nov 1 – Dec 7, 2026).
 
 Order agreed in the search report: AAST kidney 2025 → LI-RADS TRA 2024 → ESE adrenal 2023 →
 Kyoto IPMN 2024 → ACR–NKF iodinated 2020 and gadolinium 2021 → McDonald 2024 + MAGNIMS 2024 →
@@ -164,23 +165,23 @@ ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST �
 |---|---|---|---|---|
 | 1 | abdomen | AAST rim 2025 (Keihani) | 10.1097/TA.0000000000004509 | missing |
 | 2 | abdomen | AAST pâncreas 2024 (Notrica) | 10.1097/TA.0000000000004522 | missing |
-| 3 | abdomen | Kyoto IPMN 2024 (Ohtsuka) | 10.1016/j.pan.2023.12.009 | missing |
+| 3 | abdomen | Kyoto IPMN 2024 (Ohtsuka) | 10.1016/j.pan.2023.12.009 | PDF on VPS (not in Mendeley) |
 | 4 | abdomen | ESE incidentaloma adrenal 2023 (Fassnacht) | 10.1093/ejendo/lvad066 | missing |
 | 5 | abdomen | LI-RADS TRA 2024 (Aslam) | 10.1148/radiol.232408 | partial: ACR LI-RADS CT/MRI TRA v2024 core (radiation and non-radiation) in Mendeley; Aslam article missing |
 | 6 | pelvis-obstetrics | Timmerman 2021 ESGO/ISUOG/IOTA/ESGE | 10.1136/ijgc-2021-002565 | Mendeley + PDF (UOG co-publication, doi 10.1002/uog.23635) |
-| 7 | pelvis-obstetrics | PI-QUAL v2 (de Rooij) | 10.1007/s00330-024-10795-4 | missing |
-| 8 | pelvis-obstetrics | MUSA adenomiose 2022 (Harmsen) | 10.1002/uog.24786 | missing |
+| 7 | pelvis-obstetrics | PI-QUAL v2 (de Rooij) | 10.1007/s00330-024-10795-4 | PDF on VPS (not in Mendeley) |
+| 8 | pelvis-obstetrics | MUSA adenomiose 2022 (Harmsen) | 10.1002/uog.24786 | PDF on VPS (not in Mendeley) |
 | 9 | pelvis-obstetrics | MUSA 2015 (Van den Bosch) | 10.1002/uog.14806 | missing |
 | 10 | pelvis-obstetrics | ESUR microlitíase 2015 (Richenberg) | 10.1007/s00330-014-3437-x | Mendeley (no PDF); PDF on VPS (artigos-oa) |
 | 11 | breast | CBR/SBM/FEBRASGO rastreamento 2023 (Urban) (BR) | 10.1590/0100-3984.2023.0064 | missing |
-| 12 | breast | EUSOBI mamas densas 2022 (Mann) | 10.1007/s00330-022-08617-6 | missing |
+| 12 | breast | EUSOBI mamas densas 2022 (Mann) | 10.1007/s00330-022-08617-6 | PDF on VPS (not in Mendeley) |
 | 13 | breast | ACR alto risco 2023 (Monticciolo) | 10.1016/j.jacr.2023.04.002 | missing |
-| 14 | breast | ESR Essentials EUSOBI 2024 (Marcon) | 10.1007/s00330-024-10740-5 | missing |
+| 14 | breast | ESR Essentials EUSOBI 2024 (Marcon) | 10.1007/s00330-024-10740-5 | PDF on VPS (not in Mendeley) |
 | 15 | breast | FEBRASGO 2023 RBGO (BR) | 10.1055/s-0043-1772498 | missing |
-| 16 | thyroid-neck | ATA 2025 CDT (Ringel) | 10.1177/10507256251363120 | missing |
+| 16 | thyroid-neck | ATA 2025 CDT (Ringel) | 10.1177/10507256251363120 | PDF on VPS (not in Mendeley) |
 | 17 | thyroid-neck | Léxico internacional nódulo tireoide (Durante 2023) | 10.1148/radiol.231481 | missing |
-| 18 | thyroid-neck | ETA 2023 EU-TIRADS (Durante) | 10.1530/ETJ-23-0067 | missing |
-| 19 | thyroid-neck | K-TIRADS 2021 (Ha) | 10.3348/kjr.2021.0713 | missing |
+| 18 | thyroid-neck | ETA 2023 EU-TIRADS (Durante) | 10.1530/ETJ-23-0067 | PDF on VPS (not in Mendeley) |
+| 19 | thyroid-neck | K-TIRADS 2021 (Ha) | 10.3348/kjr.2021.0713 | PDF on VPS (not in Mendeley); DOI matches the PDF metadata |
 | 20 | thyroid-neck | Consenso brasileiro nódulo/CDT 2013 (Rosário) (BR) | 10.1590/S0004-27302013000400002 | missing |
 | 21 | chest | Fleischner glossário 2024 (Bankier) | 10.1148/radiol.232558 | Mendeley, no PDF |
 | 22 | chest | Fleischner ILA 2020 (Hatabu) | 10.1016/S2213-2600(20)30168-5 | missing |
@@ -190,33 +191,43 @@ ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST �
 | 26 | neuro | McDonald 2024 (Montalban) | 10.1016/S1474-4422(25)00270-4 | PDF on VPS only (not in Mendeley) |
 | 27 | neuro | MAGNIMS-CMSC-NAIMS 2024 (Barkhof) | 10.1016/S1474-4422(25)00304-7 | missing |
 | 28 | neuro | ARIA (Cogswell 2022) | 10.3174/ajnr.A7586 | missing |
-| 29 | neuro | Sociedade Alemã Neurorradiologia EM 2026 | 10.1007/s00062-026-01670-4 | missing |
+| 29 | neuro | Sociedade Alemã Neurorradiologia EM 2026 | 10.1007/s00062-026-01670-4 | PDF on VPS (not in Mendeley) |
 | 30 | neuro | AHA AVC 2019 (Powers) | 10.1161/STR.0000000000000211 | missing |
-| 31 | vascular | ESVS carótida 2023 (Naylor) | 10.1016/j.ejvs.2022.04.011 | missing |
+| 31 | vascular | ESVS carótida 2023 (Naylor) | 10.1016/j.ejvs.2022.04.011 | PDF on VPS (not in Mendeley) |
 | 32 | vascular | SRU TVP 2018 (Needleman) | 10.1161/CIRCULATIONAHA.117.030687 | PDF on VPS only |
-| 33 | vascular | ESVS venoso crônico 2022 (De Maeseneer) | 10.1016/j.ejvs.2021.12.024 | missing |
-| 34 | vascular | IAC carótida 2021 (sem DOI) | no DOI | missing |
-| 35 | vascular | CSVS duplex cerebrovascular v2.0 2025 (sem DOI) | no DOI | missing |
-| 36 | msk-spine | Bone-RADS SSR 2022 (Chang) | 10.1007/s00256-022-04022-8 | missing |
+| 33 | vascular | ESVS venoso crônico 2022 (De Maeseneer) | 10.1016/j.ejvs.2021.12.024 | PDF on VPS (not in Mendeley) |
+| 34 | vascular | IAC carótida 2021 (sem DOI) | no DOI | PDF on VPS (not in Mendeley) |
+| 35 | vascular | CSVS duplex cerebrovascular v2.0 2025 (sem DOI) | no DOI | PDF on VPS (not in Mendeley) |
+| 36 | msk-spine | Bone-RADS SSR 2022 (Chang) | 10.1007/s00256-022-04022-8 | PDF on VPS (not in Mendeley) |
 | 37 | msk-spine | ACR Bone-RADS 2023 (Caracciolo) | 10.1016/j.jacr.2023.07.017 | PDF on VPS only |
-| 38 | msk-spine | Bone-RADS-CT validação 2025 (Xing) | 10.1186/s13244-025-02057-8 | missing |
-| 39 | msk-spine | Bone-RADS-MRI validação 2025 (Xing) | no DOI | missing |
+| 38 | msk-spine | Bone-RADS-CT validação 2025 (Xing) | 10.1186/s13244-025-02057-8 | PDF on VPS (not in Mendeley) |
+| 39 | msk-spine | Bone-RADS-MRI validação 2025 (Xing) | no DOI | PDF on VPS (not in Mendeley); PDF metadata gives DOI 10.1186/s13244-025-02040-3 (not yet checked against Crossref) |
 | 40 | msk-spine | Bone-RADS revisão comparativa (Ghasemi 2024) | 10.1055/a-2262-8411 | missing |
 | 41 | pediatrics | AAP 2025 UTD perinatal (Herndon) | 10.1542/peds.2025-071814 | missing |
 | 42 | pediatrics | ESR Essentials rim pediátrico ESPR 2025 (Woźniak) | 10.1007/s00330-025-12100-3 | Mendeley + PDF |
-| 43 | pediatrics | Percentis rim pediátrico big data 2025 | 10.1148/ryai.250056 | missing |
+| 43 | pediatrics | Percentis rim pediátrico big data 2025 | 10.1148/ryai.250056 | PDF on VPS (not in Mendeley) |
 | 44 | pediatrics | Obrycki 2022 comprimento renal | 10.1007/s00467-021-05303-5 | Mendeley + PDF |
 | 45 | pediatrics | ESPR UCM 2024 | 10.1007/s00247-024-05883-y | Mendeley + PDF |
-| 46 | oncology | Node-RADS 2021 (Elsholtz) | 10.1007/s00330-020-07572-4 | missing |
+| 46 | oncology | Node-RADS 2021 (Elsholtz) | 10.1007/s00330-020-07572-4 | PDF on VPS (not in Mendeley) |
 | 47 | oncology | iRECIST 2017 (Seymour) | 10.1016/S1470-2045(17)30074-8 | missing |
 | 48 | oncology | PROMISE V2 2023 (Seifert) | 10.1016/j.eururo.2023.02.002 | PDF on VPS only |
 | 49 | oncology | PSMA-RADS 2.0 2023 (Werner) | 10.1016/j.eururo.2023.06.008 | missing |
 | 50 | oncology | PERCIST 2009 (Wahl) | 10.2967/jnumed.108.057307 | missing |
-| 51 | general | ACR-NKF contraste iodado 2020 (Davenport) | 10.1148/radiol.2019192094 | missing |
-| 52 | general | ACR-NKF gadolínio 2021 (Weinreb) | 10.1148/radiol.2020202903 | missing |
-| 53 | general | ESUR PC-AKI parte 1 2018 (van der Molen) | 10.1007/s00330-017-5246-5 | missing |
-| 54 | general | ESUR PC-AKI parte 2 2018 (van der Molen) | 10.1007/s00330-017-5247-4 | missing |
-| 55 | general | ACR Manual on Contrast Media (sem DOI) | no DOI | missing |
+| 51 | general | ACR-NKF contraste iodado 2020 (Davenport) | 10.1148/radiol.2019192094 | partial: Kidney Medicine co-publication on VPS (doi 10.1016/j.xkme.2020.01.001); Radiology version missing |
+| 52 | general | ACR-NKF gadolínio 2021 (Weinreb) | 10.1148/radiol.2020202903 | partial: Kidney Medicine co-publication on VPS (doi 10.1016/j.xkme.2020.10.001); Radiology version missing |
+| 53 | general | ESUR PC-AKI parte 1 2018 (van der Molen) | 10.1007/s00330-017-5246-5 | PDF on VPS (not in Mendeley) |
+| 54 | general | ESUR PC-AKI parte 2 2018 (van der Molen) | 10.1007/s00330-017-5247-4 | PDF on VPS (not in Mendeley) |
+| 55 | general | ACR Manual on Contrast Media (sem DOI) | no DOI | PDF on VPS (edition not checked) |
+| 56 | abdomen | IPNB Bangkok consensus 2026 (Luvira) — first international criteria for diagnosis, reporting and management of intraductal papillary neoplasm of the bile duct (Delphi, 24 questions) | 10.1002/jhbp.70224 | missing |
+| 57 | abdomen | Consenso brasileiro CHC 2026: resposta, seguimento (Coimbra) (BR) — 43-expert Delphi on systemic therapy, imaging response assessment and post-treatment follow-up intervals | 10.1590/0102-672020260000059e1988 | missing |
+| 58 | pelvis-obstetrics | ESR Essentials RM de escroto ESUR 2026 (Tsili) — ESUR scrotal working group mpMRI protocol and practice recommendations for indeterminate scrotal US findings | 10.1007/s00330-026-12975-w | missing |
+| 59 | pelvis-obstetrics | Variantes cerebrais fetais, Delphi internacional 2026 (Lesieur) — consensus classification and management of 48 fetal-brain US variants that are neither clearly benign nor pathological | 10.1002/uog.70354 | missing |
+| 60 | breast | EUSOBI mamografia contrastada (CEM) 2026 (van Nijnatten) — protocols, iodinated contrast safety, indications and standardized CEM reporting | 10.1007/s00330-026-13054-w | missing |
+| 61 | chest | ACR Lung-RADS v2026 (ACR, 30/11/2026) — first revision since v2022: whole-mm sizes, new growth definition, revised GGN/juxtapleural/atypical cyst rules, PET/CT guidance | no DOI (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS) | missing |
+| 62 | vascular | Delphi transatlântico AAA 2026 (Paraskevas) — 50 US/European experts vote on 9 open questions left by SVS and ESVS AAA guidelines (thresholds, surveillance) | 10.1053/j.semvascsurg.2026.11.002 | missing |
+| 63 | pediatrics | BIOMAP-PCF 2026 (Paolella) — age- and sex-specific MRI reference curves of posterior fossa structures, 1,054 children 0–18 y | 10.3174/ajnr.A9705 | missing |
+| 64 | pediatrics | Veia porta pediátrica na TC 2026 (Yasar) — CT reference values (axial and MPR) of portal and splenic veins in 1,101 children | 10.1007/s00247-026-06828-3 | missing |
+| 65 | oncology | SNMMI/EANM/ACNM FDG PET e agonistas GLP-1 2026 (Kang) — consensus on altered FDG biodistribution (muscle, myocardium, gastric retention) and patient preparation | 10.2967/jnumed.126.274185 | missing |
 
 ## How Digitado-IA will consume it
 
