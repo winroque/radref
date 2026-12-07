@@ -148,6 +148,76 @@ Prendergast 2014, Alves Rosa 2021, Villalobos Gálvez 2021.
 Marshall 1991, Maas 2005 (Rotterdam), Fardon 2014 (lumbar nomenclature 2.0), Elsholtz 2021
 (Node-RADS, 10.1007/s00330-020-07572-4).
 
+## Phase 4 — recent sources, 5 per area (search of 2026-11-26)
+
+Candidates from a literature search for recent guidelines, RADS updates and reference values
+(5 per area). DOIs marked in the search report as unverified (K-TIRADS, Rosário 2013, ESC PE/PH/CCS,
+Powers 2019, PERCIST, ESUR PC-AKI part 2, ryai.250056, ESPR VCUG) must go through
+`add_reference.py` before use. Library check of 2026-12-07 (Mendeley + PDFs on the VPS):
+11 of 55 at least partly in hand, 44 missing.
+
+Order agreed in the search report: AAST kidney 2025 → LI-RADS TRA 2024 → ESE adrenal 2023 →
+Kyoto IPMN 2024 → ACR–NKF iodinated 2020 and gadolinium 2021 → McDonald 2024 + MAGNIMS 2024 →
+ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST → Bone-RADS (SSR 2022).
+
+| # | Area | Source | DOI | Have it? |
+|---|---|---|---|---|
+| 1 | abdomen | AAST rim 2025 (Keihani) | 10.1097/TA.0000000000004509 | missing |
+| 2 | abdomen | AAST pâncreas 2024 (Notrica) | 10.1097/TA.0000000000004522 | missing |
+| 3 | abdomen | Kyoto IPMN 2024 (Ohtsuka) | 10.1016/j.pan.2023.12.009 | missing |
+| 4 | abdomen | ESE incidentaloma adrenal 2023 (Fassnacht) | 10.1093/ejendo/lvad066 | missing |
+| 5 | abdomen | LI-RADS TRA 2024 (Aslam) | 10.1148/radiol.232408 | partial: ACR LI-RADS CT/MRI TRA v2024 core (radiation and non-radiation) in Mendeley; Aslam article missing |
+| 6 | pelvis-obstetrics | Timmerman 2021 ESGO/ISUOG/IOTA/ESGE | 10.1136/ijgc-2021-002565 | Mendeley + PDF (UOG co-publication, doi 10.1002/uog.23635) |
+| 7 | pelvis-obstetrics | PI-QUAL v2 (de Rooij) | 10.1007/s00330-024-10795-4 | missing |
+| 8 | pelvis-obstetrics | MUSA adenomiose 2022 (Harmsen) | 10.1002/uog.24786 | missing |
+| 9 | pelvis-obstetrics | MUSA 2015 (Van den Bosch) | 10.1002/uog.14806 | missing |
+| 10 | pelvis-obstetrics | ESUR microlitíase 2015 (Richenberg) | 10.1007/s00330-014-3437-x | Mendeley (no PDF); PDF on VPS (artigos-oa) |
+| 11 | breast | CBR/SBM/FEBRASGO rastreamento 2023 (Urban) (BR) | 10.1590/0100-3984.2023.0064 | missing |
+| 12 | breast | EUSOBI mamas densas 2022 (Mann) | 10.1007/s00330-022-08617-6 | missing |
+| 13 | breast | ACR alto risco 2023 (Monticciolo) | 10.1016/j.jacr.2023.04.002 | missing |
+| 14 | breast | ESR Essentials EUSOBI 2024 (Marcon) | 10.1007/s00330-024-10740-5 | missing |
+| 15 | breast | FEBRASGO 2023 RBGO (BR) | 10.1055/s-0043-1772498 | missing |
+| 16 | thyroid-neck | ATA 2025 CDT (Ringel) | 10.1177/10507256251363120 | missing |
+| 17 | thyroid-neck | Léxico internacional nódulo tireoide (Durante 2023) | 10.1148/radiol.231481 | missing |
+| 18 | thyroid-neck | ETA 2023 EU-TIRADS (Durante) | 10.1530/ETJ-23-0067 | missing |
+| 19 | thyroid-neck | K-TIRADS 2021 (Ha) | 10.3348/kjr.2021.0713 | missing |
+| 20 | thyroid-neck | Consenso brasileiro nódulo/CDT 2013 (Rosário) (BR) | 10.1590/S0004-27302013000400002 | missing |
+| 21 | chest | Fleischner glossário 2024 (Bankier) | 10.1148/radiol.232558 | Mendeley, no PDF |
+| 22 | chest | Fleischner ILA 2020 (Hatabu) | 10.1016/S2213-2600(20)30168-5 | missing |
+| 23 | chest | ESC TEP 2019 (Konstantinides) | 10.1093/eurheartj/ehz405 | missing |
+| 24 | chest | ESC/ERS HP 2022 (Humbert) | 10.1093/eurheartj/ehac237 | missing |
+| 25 | chest | ESC SCC 2024 (Vrints) | 10.1093/eurheartj/ehae177 | missing |
+| 26 | neuro | McDonald 2024 (Montalban) | 10.1016/S1474-4422(25)00270-4 | PDF on VPS only (not in Mendeley) |
+| 27 | neuro | MAGNIMS-CMSC-NAIMS 2024 (Barkhof) | 10.1016/S1474-4422(25)00304-7 | missing |
+| 28 | neuro | ARIA (Cogswell 2022) | 10.3174/ajnr.A7586 | missing |
+| 29 | neuro | Sociedade Alemã Neurorradiologia EM 2026 | 10.1007/s00062-026-01670-4 | missing |
+| 30 | neuro | AHA AVC 2019 (Powers) | 10.1161/STR.0000000000000211 | missing |
+| 31 | vascular | ESVS carótida 2023 (Naylor) | 10.1016/j.ejvs.2022.04.011 | missing |
+| 32 | vascular | SRU TVP 2018 (Needleman) | 10.1161/CIRCULATIONAHA.117.030687 | PDF on VPS only |
+| 33 | vascular | ESVS venoso crônico 2022 (De Maeseneer) | 10.1016/j.ejvs.2021.12.024 | missing |
+| 34 | vascular | IAC carótida 2021 (sem DOI) | no DOI | missing |
+| 35 | vascular | CSVS duplex cerebrovascular v2.0 2025 (sem DOI) | no DOI | missing |
+| 36 | msk-spine | Bone-RADS SSR 2022 (Chang) | 10.1007/s00256-022-04022-8 | missing |
+| 37 | msk-spine | ACR Bone-RADS 2023 (Caracciolo) | 10.1016/j.jacr.2023.07.017 | PDF on VPS only |
+| 38 | msk-spine | Bone-RADS-CT validação 2025 (Xing) | 10.1186/s13244-025-02057-8 | missing |
+| 39 | msk-spine | Bone-RADS-MRI validação 2025 (Xing) | no DOI | missing |
+| 40 | msk-spine | Bone-RADS revisão comparativa (Ghasemi 2024) | 10.1055/a-2262-8411 | missing |
+| 41 | pediatrics | AAP 2025 UTD perinatal (Herndon) | 10.1542/peds.2025-071814 | missing |
+| 42 | pediatrics | ESR Essentials rim pediátrico ESPR 2025 (Woźniak) | 10.1007/s00330-025-12100-3 | Mendeley + PDF |
+| 43 | pediatrics | Percentis rim pediátrico big data 2025 | 10.1148/ryai.250056 | missing |
+| 44 | pediatrics | Obrycki 2022 comprimento renal | 10.1007/s00467-021-05303-5 | Mendeley + PDF |
+| 45 | pediatrics | ESPR UCM 2024 | 10.1007/s00247-024-05883-y | Mendeley + PDF |
+| 46 | oncology | Node-RADS 2021 (Elsholtz) | 10.1007/s00330-020-07572-4 | missing |
+| 47 | oncology | iRECIST 2017 (Seymour) | 10.1016/S1470-2045(17)30074-8 | missing |
+| 48 | oncology | PROMISE V2 2023 (Seifert) | 10.1016/j.eururo.2023.02.002 | PDF on VPS only |
+| 49 | oncology | PSMA-RADS 2.0 2023 (Werner) | 10.1016/j.eururo.2023.06.008 | missing |
+| 50 | oncology | PERCIST 2009 (Wahl) | 10.2967/jnumed.108.057307 | missing |
+| 51 | general | ACR-NKF contraste iodado 2020 (Davenport) | 10.1148/radiol.2019192094 | missing |
+| 52 | general | ACR-NKF gadolínio 2021 (Weinreb) | 10.1148/radiol.2020202903 | missing |
+| 53 | general | ESUR PC-AKI parte 1 2018 (van der Molen) | 10.1007/s00330-017-5246-5 | missing |
+| 54 | general | ESUR PC-AKI parte 2 2018 (van der Molen) | 10.1007/s00330-017-5247-4 | missing |
+| 55 | general | ACR Manual on Contrast Media (sem DOI) | no DOI | missing |
+
 ## How Digitado-IA will consume it
 
 Git submodule (or vendored copy) pinned to a tag, inside the project; the skill reads

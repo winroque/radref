@@ -1,0 +1,5 @@
+# Add to the Caddyfile (template: replace the host name), then: sudo systemctl reload caddy
+radref.example.org {
+	encode gzip
+	reverse_proxy 127.0.0.1:8790
+}

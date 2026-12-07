@@ -16,6 +16,12 @@
 - If the needed fact is in "What the source does not say", do not attribute it to the source.
 - The physician's dictation always prevails over this base.
 
+## MCP
+
+An MCP server (`mcp-server/radref_mcp.py`) exposes the same content as tools: `search`,
+`get_entry` (whole entry or chosen sections), `cite` (reviewed Vancouver strings), `list_entries`,
+`get_reference`, `about`. Every answer includes the radref commit. See `mcp-server/README.md`.
+
 ## Files
 
 - [index.json](index.json): list of entries

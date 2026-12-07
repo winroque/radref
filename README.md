@@ -29,6 +29,7 @@ templates/entry-template.md   copy this to start an entry
 schema/entry.schema.json      required front-matter fields
 scripts/                      build_index.py · check_refs.py · add_reference.py · build_site.py
 docs/for-tools.md             contract for tools that consume this base
+mcp-server/                   MCP server: lets Claude and other AI tools search and read the base
 ROADMAP.md                    what is planned, in which order
 ```
 
@@ -54,4 +55,5 @@ python3 scripts/build_index.py           # validates entries, regenerates index.
 python3 scripts/check_refs.py            # re-checks every DOI against Crossref (needs network)
 python3 scripts/add_reference.py <id> <doi>   # adds a reference as an unreviewed draft
 pip install markdown && python3 scripts/build_site.py   # builds the browse site into _site/
+python3 mcp-server/radref_mcp.py         # MCP server (stdio); see mcp-server/README.md
 ```

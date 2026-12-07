@@ -20,3 +20,6 @@
    disagreeing systems to use: those are the tool's (or the service's) configuration, not
    radref's.
 9. **No patient data** ever goes into this repository, its issues or its pull requests.
+10. **MCP access.** Tools may read the base through the MCP server in `mcp-server/` instead of
+    the files. The server serves one checkout and returns its commit with every answer; record
+    that commit as in item 2. For report generation, point it at a pinned checkout (item 1).

@@ -1,0 +1,21 @@
+# /etc/systemd/system/radref-mcp.service  (template: adjust User, paths and port)
+[Unit]
+Description=radref MCP server (read-only)
+After=network-online.target
+
+[Service]
+User=radref
+WorkingDirectory=/opt/radref
+EnvironmentFile=-/etc/radref-mcp.env
+# /etc/radref-mcp.env: RADREF_MCP_TOKEN=... and RADREF_MCP_ALLOWED_HOSTS=radref.example.org
+ExecStart=/opt/radref-venv/bin/python /opt/radref/mcp-server/radref_mcp.py --http --host 127.0.0.1 --port 8790
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/opt/radref
+PrivateTmp=true
+MemoryMax=200M
+
+[Install]
+WantedBy=multi-user.target
