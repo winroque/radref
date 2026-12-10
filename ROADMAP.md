@@ -153,9 +153,10 @@ Marshall 1991, Maas 2005 (Rotterdam), Fardon 2014 (lumbar nomenclature 2.0), Els
 Candidates from a literature search for recent guidelines, RADS updates and reference values
 (5 per area). DOIs marked in the search report as unverified (K-TIRADS, Rosário 2013, ESC PE/PH/CCS,
 Powers 2019, PERCIST, ESUR PC-AKI part 2, ryai.250056, ESPR VCUG) must go through
-`add_reference.py` before use. Library check of 2026-12-07 (Mendeley + PDFs on the VPS):
-34 of 65 at least partly in hand, 31 missing (21 of the first 55, plus the 10 new candidates
-56–65 from the search of 2026-12-07, Nov 1 – Dec 7, 2026).
+`add_reference.py` before use. Library check of 2026-12-10 (Mendeley + PDFs on the VPS):
+34 of 68 at least partly in hand, 34 missing (21 of the first 55, the 10 candidates 56–65 from
+the search of 2026-12-07, and the 3 new candidates 66–68 from the search of 2026-12-10,
+Dec 7 – Dec 10, 2026). No library change since 2026-12-07.
 
 Order agreed in the search report: AAST kidney 2025 → LI-RADS TRA 2024 → ESE adrenal 2023 →
 Kyoto IPMN 2024 → ACR–NKF iodinated 2020 and gadolinium 2021 → McDonald 2024 + MAGNIMS 2024 →
@@ -228,6 +229,9 @@ ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST �
 | 63 | pediatrics | BIOMAP-PCF 2026 (Paolella) — age- and sex-specific MRI reference curves of posterior fossa structures, 1,054 children 0–18 y | 10.3174/ajnr.A9705 | missing |
 | 64 | pediatrics | Veia porta pediátrica na TC 2026 (Yasar) — CT reference values (axial and MPR) of portal and splenic veins in 1,101 children | 10.1007/s00247-026-06828-3 | missing |
 | 65 | oncology | SNMMI/EANM/ACNM FDG PET e agonistas GLP-1 2026 (Kang) — consensus on altered FDG biodistribution (muscle, myocardium, gastric retention) and patient preparation | 10.2967/jnumed.126.274185 | missing |
+| 66 | neuro | Normative references for hippocampal subfield volumes 2026 (Du) — 3D T1 MRI centile curves from 34,789 healthy people aged 4–85 y, with deviation scores in MCI/AD, PD, SVD and MS | 10.1038/s41467-026-79269-z | missing |
+| 67 | msk-spine | SSR standardized MRI reporting of the rotator cuff 2026 (Kresse) — consensus terminology for tendinosis, tear types, muscle atrophy, bursitis and the post-operative cuff | 10.1007/s00256-026-05455-1 | missing |
+| 68 | pediatrics | Pediatric CT skeletal muscle reference values 2026 (Wei) — age- and sex-specific SMA/SMI quantile curves at T5, T8, T12 and L3 in 1,000 children, plus L3-SMA prediction formulas | 10.1007/s00256-026-05458-y | missing |
 
 ## How Digitado-IA will consume it
 
