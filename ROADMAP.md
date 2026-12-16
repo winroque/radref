@@ -153,7 +153,7 @@ Marshall 1991, Maas 2005 (Rotterdam), Fardon 2014 (lumbar nomenclature 2.0), Els
 Candidates from a literature search for recent guidelines, RADS updates and reference values
 (5 per area). DOIs marked in the search report as unverified (K-TIRADS, Rosário 2013, ESC PE/PH/CCS,
 Powers 2019, PERCIST, ESUR PC-AKI part 2, ryai.250056, ESPR VCUG) must go through
-`add_reference.py` before use. Library check of 2026-12-13 (Mendeley + PDFs on the VPS):
+`add_reference.py` before use. Library check of 2026-12-16 (Mendeley + PDFs on the VPS; the search of Dec 13 – Dec 16, 2026 found no new candidates):
 34 of 70 at least partly in hand, 36 missing (21 of the first 55, the 10 candidates 56–65 from
 the search of 2026-12-07, the 3 candidates 66–68 from the search of 2026-12-10, and the 2 new
 candidates 69–70 from the search of 2026-12-13, Dec 10 – Dec 13, 2026). No library change
