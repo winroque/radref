@@ -236,6 +236,27 @@ ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST �
 | 69 | abdomen | ESR Essentials renal masses ESUR 2026 (Gutierrez) — ESUR renal working group practice recommendations: US/CT/MRI protocols and use of Bosniak, clear-cell likelihood score (ccLS) and KI-RADS | 10.1007/s00330-026-13125-y | missing |
 | 70 | pelvis-obstetrics | WAPM/PMF twin pregnancy guideline 2026 (Chaveeva) — graded recommendations on chorionicity/amnionicity, dating and fetal labeling, trimester-specific US surveillance, growth discordance and monochorionic complications | 10.1002/pmf2.70519 | missing |
 
+## Phase 5 — TNM for oncologic reports (started 2026-12-18)
+
+Rule (maintainer decision, 2026-12-18): **open or freely readable sources only**. The AJCC
+manual and AJCC Staging Online are excluded (the subscription terms forbid loading the content
+into AI tools or making derivative works); the UICC book (Wiley) is not reproduced. Entries are
+built from society papers (IASLC, FIGO, UICC open review, ESGAR/SAR consensus, etc.) in our own
+words; a site without such a source is listed as a gap, never reconstructed from memory.
+
+| Batch | Sites | Status |
+|---|---|---|
+| 1 | Lung, thymus, pleural mesothelioma; plus `oncology/tnm-9th-edition-overview` | thymus and mesothelioma verified; lung **draft** (gaps below); overview verified |
+| 2 | Rectum, colon, pancreas, liver | not started |
+| 3 | Gynaecological (FIGO: cervix 2018, endometrium 2023, ovary) | not started |
+| 4 | Kidney, prostate, breast, lymphoma (Lugano) | not started |
+
+**Lung gaps — PDFs needed** (JTO/Elsevier, not in PMC, publisher page refuses automated reading):
+Rami-Porta 2024 stage groups (10.1016/j.jtho.2024.02.011); Fong 2024 M descriptors
+(10.1016/j.jtho.2024.01.019); Van Schil 2024 Supplemental Table 1 (full T descriptors); the UICC
+review's Supporting Information (Table S1 lung stages, mesothelioma full classification, Table S2
+cervix), downloadable from PMC13432304.
+
 ## How Digitado-IA will consume it
 
 Git submodule (or vendored copy) pinned to a tag, inside the project; the skill reads

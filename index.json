@@ -457,6 +457,68 @@
    "last_reviewed": "2026-11-12"
   },
   {
+   "id": "tnm-lung-9th",
+   "title": "Lung cancer (NSCLC) — TNM 9th edition; what changed (N2a/N2b, M1c1/M1c2), T size cut-offs and the descriptors found in open sources",
+   "type": "classification",
+   "area": "chest",
+   "modalities": [
+    "CT",
+    "PET"
+   ],
+   "population": "adults",
+   "source_version": "TNM 9th edition (IASLC proposals 2023-2024, adopted by UICC 2025)",
+   "status": "draft",
+   "sources": [
+    "brierley-uicc-tnm9-2026",
+    "vanschil-lung-t-tnm9-2024",
+    "huang-lung-n-tnm9-2024"
+   ],
+   "superseded_by": "",
+   "path": "entries/chest/tnm-lung-9th.md",
+   "last_reviewed": "2026-12-18"
+  },
+  {
+   "id": "tnm-pleural-mesothelioma-9th",
+   "title": "Pleural mesothelioma — TNM 9th edition (IASLC/UICC); clinical T by CT pleural thickness (Psum, Fmax), N, M and stage groups",
+   "type": "classification",
+   "area": "chest",
+   "modalities": [
+    "CT"
+   ],
+   "population": "adults",
+   "source_version": "TNM 9th edition (IASLC proposals 2024, adopted by UICC 2025)",
+   "status": "verified",
+   "sources": [
+    "gill-meso-t-tnm9-2024",
+    "meso-n-tnm9-2024",
+    "meso-m-tnm9-2024",
+    "brierley-uicc-tnm9-2026"
+   ],
+   "superseded_by": "",
+   "path": "entries/chest/tnm-pleural-mesothelioma-9th.md",
+   "last_reviewed": "2026-12-18"
+  },
+  {
+   "id": "tnm-thymic-epithelial-9th",
+   "title": "Thymic epithelial tumours — TNM 9th edition (IASLC/UICC) T, N, M categories and stage groups",
+   "type": "classification",
+   "area": "chest",
+   "modalities": [
+    "CT",
+    "MRI"
+   ],
+   "population": "adults",
+   "source_version": "TNM 9th edition (IASLC proposal 2023, adopted by UICC 2025)",
+   "status": "verified",
+   "sources": [
+    "ruffini-thymic-tnm9-2023",
+    "brierley-uicc-tnm9-2026"
+   ],
+   "superseded_by": "",
+   "path": "entries/chest/tnm-thymic-epithelial-9th.md",
+   "last_reviewed": "2026-12-18"
+  },
+  {
    "id": "lumbar-disc-nomenclature-2-2014",
    "title": "Lumbar disc nomenclature 2.0 (NASS/ASSR/ASNR 2014) — bulge, protrusion, extrusion, sequestration, annular fissure",
    "type": "terminology",
@@ -642,6 +704,27 @@
    "superseded_by": "",
    "path": "entries/oncology/recist-1-1-2009.md",
    "last_reviewed": "2026-11-12"
+  },
+  {
+   "id": "tnm-9th-edition-overview",
+   "title": "TNM 9th edition (UICC 2025) — what changed from the 8th edition, with the imaging-relevant rules (iENE, prostate (mr)/(PET) suffix, lung N2a/N2b, mesothelioma Psum, cervix size, lymphoma bulk)",
+   "type": "classification",
+   "area": "oncology",
+   "modalities": [
+    "CT",
+    "MRI",
+    "PET",
+    "US"
+   ],
+   "population": "all",
+   "source_version": "UICC TNM Classification of Malignant Tumours, 9th edition (2025), as summarised by the UICC TNM committee in 2026",
+   "status": "verified",
+   "sources": [
+    "brierley-uicc-tnm9-2026"
+   ],
+   "superseded_by": "",
+   "path": "entries/oncology/tnm-9th-edition-overview.md",
+   "last_reviewed": "2026-12-18"
   },
   {
    "id": "thyroid-volume-children-who-2004",
@@ -1367,9 +1450,9 @@
   }
  ],
  "counts": {
-  "entries": 69,
-  "verified": 69,
-  "references": 138,
-  "references_reviewed": 137
+  "entries": 73,
+  "verified": 72,
+  "references": 145,
+  "references_reviewed": 144
  }
 }

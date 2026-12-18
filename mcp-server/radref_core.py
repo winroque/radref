@@ -55,6 +55,11 @@ PT_EN = {
     "tireoidiano": "thyroid", "tireoidiana": "thyroid", "hepatica": "liver hepatic",
     "esplenico": "spleen splenic", "pelve": "pelvis pelvic", "abdome": "abdomen abdominal",
     "torax": "chest thoracic", "cerebro": "brain", "encefalo": "brain", "parede": "wall",
+    "timoma": "thymoma thymic", "timo": "thymus thymic", "timico": "thymic thymus",
+    "mesotelioma": "mesothelioma", "pleura": "pleura pleural", "pleural": "pleural pleura",
+    "estadiamento": "staging tnm stage", "estadio": "stage staging", "metastase": "metastasis",
+    "metastases": "metastasis", "orofaringe": "oropharynx oropharyngeal", "nasofaringe": "nasopharynx",
+    "colo-retal": "colorectal", "reto": "rectum rectal", "linfoma": "lymphoma",
     "espessamento": "thickening", "derrame": "effusion", "massa": "mass", "calcificacao": "calcification",
 }
 

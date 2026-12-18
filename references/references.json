@@ -454,6 +454,22 @@
   "notes": "Metadata confirmed on PubMed (PMID 31210616, PMC6677285). Vancouver checked against the PDF first page by Claude on 2026-11-11."
  },
  {
+  "id": "brierley-uicc-tnm9-2026",
+  "doi": "10.1002/ijc.70561",
+  "first_author": "Brierley",
+  "title_crossref": "The 9th Edition of the <scp>UICC TNM</scp> Classification of Malignant Tumours: Updates and Rationale for Change",
+  "journal": "Int J Cancer",
+  "year": 2026,
+  "volume": "159",
+  "issue": "7",
+  "pages": "1588-1601",
+  "vancouver": "Brierley JD, Van Eycken LJ, Giuliani ME, Rous BA, Huang SH, Asamura H, et al. The 9th edition of the UICC TNM classification of malignant tumours: updates and rationale for change. Int J Cancer. 2026;159(7):1588-601. doi:10.1002/ijc.70561",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "Open access, CC BY-NC 4.",
+  "notes": "Open access, CC BY-NC 4.0 (PMC13432304). Read in full from PMC on 2026-12-18. Supporting Information (Table S1 lung stage table, mesothelioma full classification, Table S2 cervix) not read: the PMC supplement download did not open. Vancouver checked against the PubMed record and the article's first page or manuscript header."
+ },
+ {
   "id": "cac-drs-2018",
   "doi": "10.1016/j.jcct.2018.03.008",
   "first_author": "Hecht",
@@ -957,6 +973,22 @@
   "notes": "Crossref lists only the first author and first page; co-authors and last page written from memory: confirm on the first page. An erratum exists (doi:10.1001/archinte.168.16.1782, error in abstract). Vancouver checked against the PDF first page by Claude on 2026-11-11."
  },
  {
+  "id": "gill-meso-t-tnm9-2024",
+  "doi": "10.1016/j.jtho.2024.03.007",
+  "first_author": "Gill",
+  "title_crossref": "The International Association for the Study of Lung Cancer Mesothelioma Staging Project: Proposals for Revisions of the “T” Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Pleural Mesothelioma",
+  "journal": "J Thorac Oncol",
+  "year": 2024,
+  "volume": "19",
+  "issue": "9",
+  "pages": "1310-1325",
+  "vancouver": "Gill RR, Nowak AK, Giroux DJ, Eisele M, Rosenthal A, Kindler H, et al. The International Association for the Study of Lung Cancer Mesothelioma Staging Project: proposals for revisions of the \"T\" descriptors in the forthcoming ninth edition of the TNM classification for pleural mesothelioma. J Thorac Oncol. 2024;19(9):1310-25. doi:10.1016/j.jtho.2024.03.007",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11380601), Table 2 and methods, 2026-12-18.",
+  "notes": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11380601), Table 2 and methods, 2026-12-18. Elsevier reserves text-and-data-mining rights: summarise in own words only. Vancouver checked against the PubMed record and the article's first page or manuscript header."
+ },
+ {
   "id": "gomez-uta-pi-2008",
   "doi": "10.1002/uog.5315",
   "first_author": "Gómez",
@@ -1099,6 +1131,22 @@
   "crossref_checked": "2026-11-25",
   "license_note": "",
   "notes": "Vancouver string checked on 2026-11-25 by Claude against the first page of the PDF supplied by the radiologist (Kidney Int 1991;39:1232-1239)."
+ },
+ {
+  "id": "huang-lung-n-tnm9-2024",
+  "doi": "10.1016/j.jtho.2023.10.012",
+  "first_author": "Huang",
+  "title_crossref": "The International Association for the Study of Lung Cancer Staging Project for Lung Cancer: Proposals for the Revision of the N Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Lung Cancer",
+  "journal": "J Thorac Oncol",
+  "year": 2024,
+  "volume": "19",
+  "issue": "5",
+  "pages": "766-785",
+  "vancouver": "Huang J, Osarogiagbon RU, Giroux DJ, Nishimura KK, Bille A, Cardillo G, et al. The International Association for the Study of Lung Cancer Staging Project for Lung Cancer: proposals for the revision of the N descriptors in the forthcoming ninth edition of the TNM classification for lung cancer. J Thorac Oncol. 2024;19(5):766-85. doi:10.1016/j.jtho.2023.10.012",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "All rights reserved (IASLC); read as the NIH author manuscript (PMC12323887), introduction and discussion, 2026-12-18.",
+  "notes": "All rights reserved (IASLC); read as the NIH author manuscript (PMC12323887), introduction and discussion, 2026-12-18. Elsevier TDM reservation: own words only. Vancouver checked against the PubMed record and the article's first page or manuscript header."
  },
  {
   "id": "ig21-crl-2014",
@@ -1435,6 +1483,38 @@
   "crossref_checked": "2026-11-05",
   "license_note": "",
   "notes": "Crossref lists nine authors; the 4th is given as 'Marjan van Berkum' (given) + 'Clark' (family), while the literature usually writes 'van Berkum Clark M' (the form kept in the string). Authors 1-6 and the rest of the string agree with Crossref (J Neurosurg 1991;75 Suppl:S14-S20). Not set as reviewed: the first page was not available on 2026-11-25 to settle the name form, and the journal is not indexed on PubMed."
+ },
+ {
+  "id": "meso-m-tnm9-2024",
+  "doi": "10.1016/j.jtho.2024.08.022",
+  "first_author": "Kindler",
+  "title_crossref": "The International Association for the Study of Lung Cancer Mesothelioma Staging Project: Proposals for the M Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Pleural Mesothelioma",
+  "journal": "J Thorac Oncol",
+  "year": 2024,
+  "volume": "19",
+  "issue": "11",
+  "pages": "1564-1577",
+  "vancouver": "Kindler HL, Rosenthal A, Giroux DJ, Nowak AK, Bille A, Gill RR, et al. The International Association for the Study of Lung Cancer Mesothelioma Staging Project: proposals for the M descriptors in the forthcoming ninth edition of the TNM classification for pleural mesothelioma. J Thorac Oncol. 2024;19(11):1564-77. doi:10.1016/j.jtho.2024.08.022",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC13248998), abstract and conclusions, 2026-12-18.",
+  "notes": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC13248998), abstract and conclusions, 2026-12-18. Elsevier TDM reservation: own words only. Vancouver checked against the PubMed record and the article's first page or manuscript header."
+ },
+ {
+  "id": "meso-n-tnm9-2024",
+  "doi": "10.1016/j.jtho.2024.05.003",
+  "first_author": "Bille",
+  "title_crossref": "The International Association for the Study of Lung Cancer Mesothelioma Staging Project: Proposals for the “N” Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Pleural Mesothelioma",
+  "journal": "J Thorac Oncol",
+  "year": 2024,
+  "volume": "19",
+  "issue": "9",
+  "pages": "1326-1338",
+  "vancouver": "Bille A, Ripley RT, Giroux DJ, Gill RR, Kindler HL, Nowak AK, et al. The International Association for the Study of Lung Cancer Mesothelioma Staging Project: proposals for the \"N\" descriptors in the forthcoming ninth edition of the TNM classification for pleural mesothelioma. J Thorac Oncol. 2024;19(9):1326-38. doi:10.1016/j.jtho.2024.05.003",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11380593), abstract, introduction and discussion, 2026-12-18.",
+  "notes": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11380593), abstract, introduction and discussion, 2026-12-18. Elsevier TDM reservation: own words only. Vancouver checked against the PubMed record and the article's first page or manuscript header."
  },
  {
   "id": "minichetti-birads-2026",
@@ -1792,6 +1872,22 @@
   "notes": "Vancouver string compared on 2026-11-25 by Claude with the PubMed record (PMID 16331165: authors in order, title, journal, volume/issue, pages, year) and Crossref; the PDF first page was not available, so this is a check against the bibliographic records, not against the first page. Four authors, all listed; pages 1173-82 (PubMed adds 'discussion 1173-82')."
  },
  {
+  "id": "ruffini-thymic-tnm9-2023",
+  "doi": "10.1016/j.jtho.2023.09.002",
+  "first_author": "Ruffini",
+  "title_crossref": "The International Association for the Study of Lung Cancer Thymic Epithelial Tumors Staging Project: Proposal for a Stage Classification for the Forthcoming (Ninth) Edition of the TNM Classification of Malignant Tumors",
+  "journal": "J Thorac Oncol",
+  "year": 2023,
+  "volume": "18",
+  "issue": "12",
+  "pages": "1655-1671",
+  "vancouver": "Ruffini E, Huang J, Cilento V, Goren E, Detterbeck F, Ahmad U, et al. The International Association for the Study of Lung Cancer Thymic Epithelial Tumors Staging Project: proposal for a stage classification for the forthcoming (ninth) edition of the TNM classification of malignant tumors. J Thorac Oncol. 2023;18(12):1655-71. doi:10.1016/j.jtho.2023.09.002",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "Open access, CC BY 4.",
+  "notes": "Open access, CC BY 4.0 (stated on the article's first page; PubMed lists it as all rights reserved). Full-text PDF from the University of Modena repository read 2026-12-18, Tables 1-3. Vancouver checked against the PubMed record and the article's first page or manuscript header."
+ },
+ {
   "id": "santos-elsa-cimt-2014",
   "doi": "10.1016/j.atherosclerosis.2014.09.004",
   "first_author": "Santos",
@@ -2129,6 +2225,22 @@
   "crossref_checked": "",
   "license_note": "Web educational tool; summarize only.",
   "notes": "Teaching app based on 'BI-RADS US (ACR, edição 2025)'; no publication date; read by Claude via the page text on 2026-11-12."
+ },
+ {
+  "id": "vanschil-lung-t-tnm9-2024",
+  "doi": "10.1016/j.jtho.2023.12.006",
+  "first_author": "Van Schil",
+  "title_crossref": "The International Association for the Study of Lung Cancer Lung Cancer Staging Project: Proposals for the Revisions of the T-Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Lung Cancer",
+  "journal": "J Thorac Oncol",
+  "year": 2024,
+  "volume": "19",
+  "issue": "5",
+  "pages": "749-765",
+  "vancouver": "Van Schil PE, Asamura H, Nishimura KK, Rami-Porta R, Kim YT, Bertoglio P, et al. The International Association for the Study of Lung Cancer Lung Cancer Staging Project: proposals for the revisions of the T-descriptors in the forthcoming ninth edition of the TNM classification for lung cancer. J Thorac Oncol. 2024;19(5):749-65. doi:10.1016/j.jtho.2023.12.006",
+  "vancouver_reviewed": true,
+  "crossref_checked": "2026-12-18",
+  "license_note": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11081813), 2026-12-18.",
+  "notes": "All rights reserved (IASLC/Elsevier); read as the NIH author manuscript (PMC11081813), 2026-12-18. The full 8th/9th edition T-descriptor table is its Supplemental Table 1, not read. Elsevier TDM reservation: own words only. Vancouver checked against the PubMed record and the article's first page or manuscript header."
  },
  {
   "id": "viazzi-ri-2014",
