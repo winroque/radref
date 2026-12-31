@@ -153,11 +153,12 @@ Marshall 1991, Maas 2005 (Rotterdam), Fardon 2014 (lumbar nomenclature 2.0), Els
 Candidates from a literature search for recent guidelines, RADS updates and reference values
 (5 per area). DOIs marked in the search report as unverified (K-TIRADS, Rosário 2013, ESC PE/PH/CCS,
 Powers 2019, PERCIST, ESUR PC-AKI part 2, ryai.250056, ESPR VCUG) must go through
-`add_reference.py` before use. Library check of 2026-12-28 (Mendeley + PDFs on the VPS; the search of Dec 25 – Dec 28, 2026 found no new candidates):
-34 of 75 at least partly in hand, 41 missing (21 of the first 55, the 10 candidates 56–65 from
+`add_reference.py` before use. Library check of 2026-12-31 (Mendeley + PDFs on the VPS; the search of Dec 28 – Dec 31, 2026 found 2 new candidates):
+34 of 77 at least partly in hand, 43 missing (21 of the first 55, the 10 candidates 56–65 from
 the search of 2026-12-07, the 3 candidates 66–68 from 2026-12-10, the 2 candidates 69–70 from
-2026-12-13, candidate 71 from 2026-12-19, and the 4 new candidates 72–75 from the search of
-2026-12-25, Dec 22 – Dec 25, 2026; the searches of 2026-12-16 and 2026-12-22 found none).
+2026-12-13, candidate 71 from 2026-12-19, the 4 candidates 72–75 from 2026-12-25, and the 2 new
+candidates 76–77 from the search of 2026-12-31; the searches of 2026-12-16, 2026-12-22 and
+2026-12-28 found none).
 No library change since 2026-12-07.
 
 Order agreed in the search report: AAST kidney 2025 → LI-RADS TRA 2024 → ESE adrenal 2023 →
@@ -241,6 +242,8 @@ ATA 2025 (cancer part only) → AAP 2025 perinatal UTD → Node-RADS + iRECIST �
 | 73 | pelvis-obstetrics | Pelvic US in chronic pelvic and perineal pain, modified Delphi 2026 (Sénéchal) — 43 recommendations for the pelvic US exam, including standardized Doppler assessment/reporting of pelvic congestion and rational use of MRI | 10.1016/j.jogoh.2026.103359 | missing |
 | 74 | msk-spine | Bone marrow edema syndrome, international Delphi 2026 (Grøvle) — unifies transient osteoporosis of the hip and regional migratory osteoporosis as BMES; diagnosis needs pain + MRI bone marrow edema + no alternative cause | 10.1016/j.bone.2026.118220 | missing |
 | 75 | msk-spine | Chinese expert consensus on US of superficial soft-tissue tumors 2026 (Feng) — 11 graded recommendations on technique, standardized terminology and reporting, and US features of common tumors | 10.1016/j.ultrasmedbio.2026.11.011 | missing |
+| 76 | neuro | Multiple intracranial aneurysms, international modified Delphi 2026 (Tasiou) — CTA + 3D-DSA to identify the ruptured lesion in aSAH; rupture-risk features (size, irregular shape, posterior circulation); annual imaging for untreated aneurysms | 10.1016/j.bas.2026.106091 | missing |
+| 77 | pediatrics | Pediatric near-hanging initial trauma evaluation, consensus guideline 2026 (Bergus) — systematic review of 564 children: cervical spine and cerebrovascular injury rare; selective CT/CTA guided by neuro exam, neck signs or airway symptoms | 10.1016/j.ajem.2026.12.028 | missing |
 
 ## Phase 5 — TNM for oncologic reports (started 2026-12-18)
 
